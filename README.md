@@ -59,3 +59,9 @@ npm test             # Run Vitest unit test suite
 npm run smoke        # Build and run automated Electron smoke test
 npm run dist:linux   # Build .deb and .AppImage packages into dist/
 ```
+
+## License
+
+Licensed under the [MIT License](LICENSE).
+
+*Disclaimer: All vehicle names, model designations, and brand references are trademarks of their respective owners and are used here strictly for non-commercial enthusiast and educational car-spotting enjoyment.*
