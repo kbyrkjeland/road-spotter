@@ -1,0 +1,29 @@
+appId: no.roadspotter.bildex3d
+productName: Road Spotter
+directories:
+  buildResources: build
+  output: dist
+files:
+  - out/**/*
+  - public/**/*
+  - package.json
+linux:
+  executableName: road-spotter
+  category: Game
+  icon: build/icon.png
+  synopsis: 3D car-spotting game along Norwegian roads (BilDex 3D)
+  description: >-
+    Road Spotter (BilDex 3D - CarSpotter) is a Pokemon Snap-inspired 3D
+    car-spotting desktop game set along iconic Norwegian and Nordic roads.
+  target:
+    - AppImage
+    - deb
+  desktop:
+    entry:
+      Name: Road Spotter
+      GenericName: BilDex 3D CarSpotter
+      Comment: 3D car-spotting along Norwegian roads
+      Categories: Game;Simulation;
+      StartupWMClass: road-spotter
+deb:
+  maintainer: Road Spotter Maintainer <maintainer@roadspotter.local>

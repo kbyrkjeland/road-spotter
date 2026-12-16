@@ -1,0 +1,72 @@
+@import "tailwindcss";
+
+@keyframes holoShimmer {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+@keyframes shutterFlash {
+  0% {
+    opacity: 0.92;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+
+.holo-rare {
+  background: linear-gradient(
+    125deg,
+    rgba(30, 58, 138, 0.55),
+    rgba(59, 130, 246, 0.35),
+    rgba(56, 189, 248, 0.45),
+    rgba(30, 64, 175, 0.55)
+  );
+  background-size: 260% 260%;
+  animation: holoShimmer 5s ease infinite;
+}
+
+.holo-epic {
+  background: linear-gradient(
+    125deg,
+    rgba(88, 28, 135, 0.6),
+    rgba(168, 85, 247, 0.38),
+    rgba(236, 72, 153, 0.35),
+    rgba(107, 33, 168, 0.6)
+  );
+  background-size: 260% 260%;
+  animation: holoShimmer 4.2s ease infinite;
+}
+
+.holo-legendary {
+  background: linear-gradient(
+    125deg,
+    rgba(120, 53, 15, 0.65),
+    rgba(245, 158, 11, 0.48),
+    rgba(253, 224, 71, 0.42),
+    rgba(217, 119, 6, 0.62)
+  );
+  background-size: 260% 260%;
+  animation: holoShimmer 3.2s ease infinite;
+}
+
+.animate-shutter-flash {
+  animation: shutterFlash 260ms ease-out forwards;
+}
+
+.speed-lines {
+  background: repeating-linear-gradient(
+    90deg,
+    transparent 0px,
+    transparent 24px,
+    rgba(255, 255, 255, 0.08) 24px,
+    rgba(255, 255, 255, 0.08) 38px
+  );
+}
